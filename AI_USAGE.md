@@ -5,36 +5,70 @@
 - [x] Claude (Anthropic) / Cursor IDE
 - [ ] GitHub Copilot
 - [ ] Codeium
-- [x] Gemini
+- [ ] Gemini
 - [ ] Nenhuma ferramenta de IA foi utilizada
 
 ## Como utilizei:
-- Usei o Gemini para sintetizar o guia de pesquisa OWASP API Security Top 10 e estruturar o plano de testes e prompts do laboratório.
-- Usei o Cursor IDE para gerar a estrutura inicial separada do backend (Spring Boot) e frontend (React) da aplicação SocialConnect, além do boilerplate de documentação.
+- Utilizei o Cursor IDE como ferramenta de auxílio no
+  desenvolvimento do código da aplicação SocialConnect.
+- A implementação foi realizada em conjunto com a IA,
+  consultando regras específicas de segurança das rotas
+  durante o desenvolvimento.
+- Utilizei a ferramenta para auxiliar na implementação
+  das rotas vulneráveis e seguras, buscando compreender
+  as diferenças entre elas e as possíveis formas de
+  exploração e prevenção das vulnerabilidades.
+- O desenvolvimento foi realizado utilizando Java Spring
+  Boot no backend e React no frontend, com o OWASP ZAP
+  para os testes de segurança.
 
 ## O que eu entendo 100%:
-- A diferença entre autenticação (identidade) e autorização (permissão por objeto, propriedade e função).
-- Como ocorre a falha BOLA/IDOR e como mitigá-la validando o dono do recurso no backend.
-- Por que esconder botões ou campos no React não protege a API sem validação no servidor.
-- Como consultas parametrizadas previnem SQL Injection.
+- A diferença entre autenticação e autorização.
+- A importância da validação das permissões de acesso
+  aos recursos diretamente no backend.
+- A diferença entre uma rota vulnerável e uma rota
+  que possui mecanismos de segurança.
+- A importância de implementar regras de segurança
+  no servidor, independentemente das validações
+  realizadas no frontend.
 
 ## O que precisei estudar mais:
-- Configuração do Springdoc OpenAPI para exportação ao OWASP ZAP.
-- Como diferenciar alertas passivos, ativos e falsos positivos no OWASP ZAP.
+- As possíveis vulnerabilidades relacionadas ao
+  OWASP API Security Top 10.
+- O funcionamento das vulnerabilidades abordadas
+  no projeto e suas respectivas formas de prevenção.
+- As regras de segurança necessárias para proteger
+  as rotas da aplicação.
+- A identificação de vulnerabilidades em APIs.
 
 ## Prompts Utilizados (Exemplos):
+Os prompts originais não foram registrados. Os exemplos
+abaixo representam os tipos de solicitações realizadas
+durante o desenvolvimento.
+
 **Prompt 1:**
-> "Simplifique e explique o guia de pesquisa sobre OWASP API Security Top 10 e como testar com OWASP ZAP."
+> "Quais regras de segurança devem ser aplicadas nesta
+> rota para evitar a vulnerabilidade abordada?"
 
 **Prompt 2:**
-> "Crie um mini-laboratório separado com backend em Java Spring Boot (rotas v1 vulneráveis e v2 seguras) e frontend em React para demonstrar BOLA, Broken Auth, Mass Assignment, BFLA e SQL Injection na SocialConnect."
+> "Como implementar a versão vulnerável e a versão
+> segura desta rota utilizando Spring Boot?"
+
+**Prompt 3:**
+> "Explique por que esta implementação é vulnerável
+> e como podemos corrigir esse problema."
 
 ## Declaração de Autenticidade:
 Declaro que:
-1. Todo o código entregue foi revisado e compreendido por mim.
-2. Sou capaz de explicar cada linha do código em uma arguição oral.
-3. O uso de IA foi complementar ao meu aprendizado, não substituto.
-4. Não copiei código de colegas ou de fontes não autorizadas.
+1. Participei ativamente do desenvolvimento da aplicação,
+   utilizando a IA como ferramenta de auxílio.
+2. Busquei compreender o funcionamento do código e das
+   regras de segurança implementadas.
+3. O uso de IA foi complementar ao meu desenvolvimento
+   e aprendizado, auxiliando na implementação e na
+   compreensão das vulnerabilidades abordadas.
+4. Não copiei código de colegas ou de fontes não
+   autorizadas.
 
-**Assinatura:** __________________________
-**Data:** ____/____/2026
+**Assinatura:** Vitor Manoel de Oliveira
+**Data:** 27/11/2026
