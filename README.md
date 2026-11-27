@@ -1,9 +1,10 @@
 # A2 - OWASP API Security Top 10 (SocialConnect)
 
 ## Integrantes
-- [Preencher Nome 1] (RA: [Preencher])
-- [Preencher Nome 2] (RA: [Preencher])
-- [Preencher Nome 3] (RA: [Preencher])
+- Eduardo Pereira dos Santos RA: 1710832413047
+- Igor Teixeira Corturato RA: 1710832313002
+- Mateus Braz Vieira RA: 1710832413019
+- Vitor Manoel de Oliveira RA: 1710832413012
 
 ## Tema
 Investigação e demonstração prática das principais vulnerabilidades do OWASP API Security Top 10 (2023) e Injeção SQL aplicadas à API da rede social fictícia SocialConnect, comparando endpoints vulneráveis (`v1`) e seguros (`v2`).
